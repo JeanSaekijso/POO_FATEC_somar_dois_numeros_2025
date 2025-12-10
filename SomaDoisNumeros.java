@@ -1,17 +1,16 @@
 import javax.swing.JOptionPane;
 public class SomaDoisNumeros {
-    public static void main(string[] args){
+    public static void main(String[] args){
         double primeiroValor;
         double segundoValor;
         double resultado;
-        primeiroValor = Double.parsedouble(JOptionPane.showImputDialog("Digiter o prrimeiro valor:"));
-        segundoValor = Double.parrseDouble(JOptionPane.showImputDialog("digite o segundo nomero:"));
+        primeiroValor = Double.parseDouble(JOptionPane.showInputDialog("Digiter o prrimeiro valor:"));
+        segundoValor = Double.parseDouble(JOptionPane.showInputDialog("digite o segundo nomero:"));
         resultado = primeiroValor + segundoValor;
         //JOptionPane.showMessegeDialog(null, resultado);
         //JOptionPane.showMessegeDialog(null, "O rersultado é " + resultado);
-        //JOptionPane.showMessegeDialog(null, primeiroValor "+" segundoValor "=" resultado)
-        string mensagem = String.format("%.2f + %.2f = %.2f", primeiroValor, segundoValor, resultado);
-        JOptionPane.showMessegeDialog(null, mensagem);
-        System.out.println(mesagem);
+        String mensagem = String.format("%.2f + %.2f = %.2f", primeiroValor, segundoValor, resultado);
+        JOptionPane.showMessageDialog(null, mensagem);
+        System.out.println(mensagem);
     }
 }
