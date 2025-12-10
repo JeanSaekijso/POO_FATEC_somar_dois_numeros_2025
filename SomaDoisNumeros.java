@@ -12,5 +12,6 @@ public class SomaDoisNumeros {
         //JOptionPane.showMessegeDialog(null, primeiroValor "+" segundoValor "=" resultado)
         string mensagem = String.format("%.2f + %.2f = %.2f", primeiroValor, segundoValor, resultado);
         JOptionPane.showMessegeDialog(null, mensagem);
+        System.out.println(mesagem);
     }
 }
